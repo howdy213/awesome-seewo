@@ -13,7 +13,7 @@
 - [综合项目](#综合项目)
 - [优化与管理](#优化与管理)
 - [管家密码与锁屏激活码](#管家密码与锁屏激活码)
-- [白板激活](#白板激活)
+- [白板](#白板)
 - [定制与美化](#定制与美化)
 - [监控与反监控](#监控与反监控)
 - [设备控制与硬件](#设备控制与硬件)
@@ -29,6 +29,10 @@
 
   希沃管家非侵入式优化方案，功能丰富，[原组织](https://github.com/HugoWidget) 已归档。
 
+  [HugoProgs](https://github.com/HugoWidget/HugoProgs)：命令行版本
+
+  [HugoWidgets](https://github.com/HugoWidget/HugoWidgets)：UI版本
+
 - **HugoAura 相关项目**
 
   希沃管家注入式优化方案，功能丰富，[主仓库](https://github.com/HugoAura/Seewo-HugoAura) 停止开发。  
@@ -36,6 +40,13 @@
   当前活跃分支：[HugoAura-CE](https://github.com/HugoAura-CE/Main-Enhanced)  
   ![Stars](https://img.shields.io/github/stars/HugoAura-CE/Main-Enhanced?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/HugoAura-CE/Main-Enhanced?style=flat-square)
 
+- [AuraSuite](https://github.com/189XIAOXUE/AuraSuite) HugoAura 的整合包
+
+  ![Stars](https://img.shields.io/github/stars/189XIAOXUE/AuraSuite?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/189XIAOXUE/AuraSuite?style=flat-square)  
+  **技术栈**：JavaScript、TypeScript、Electron、CSS、HTML  
+  **功能**：希沃管家增强控制台，把 HugoAura Enhanced 的注入载荷、Python 安装器、Aikari 中转整合为可独立分发的单体软件。  
+  **许可证**：GPL-3.0-or-later
+  
 - **SWToolkit 相关项目**
 
   **特点**：C/C++ 希沃优化方案，相关资源暂未开放。  
@@ -141,15 +152,23 @@
   **特点**：Android 端工具。  
   **许可证**：未知
 
+- [HugoBridge](https://github.com/yangxuqin/HugoBridge)
+
+  ![Stars](https://img.shields.io/github/stars/yangxuqin/HugoBridge?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/yangxuqin/HugoBridge?style=flat-square)  
+  **技术栈**：JavaScript、PowerShell  
+  **功能**：配合 HugoAura-Enhanced 的 Windows 端局域网解锁/锁定桥，为 SeewoAndroidAssistant 的 SAA 模块提供 HTTP API 与 UDP 自动发现。  
+  **特点**：提供安装/卸载脚本；默认 HTTP 18923、UDP 18924。  
+  **许可证**：GPL-3.0-or-later
+
 - [SeewoAndroidAssistant](https://github.com/yangxuqin/SeewoAndroidAssistant)
 
   ![Stars](https://img.shields.io/github/stars/yangxuqin/SeewoAndroidAssistant?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/yangxuqin/SeewoAndroidAssistant?style=flat-square)  
-  **技术栈**：JavaScript、Java、PowerShell  
-  **功能**：局域网下用安卓手机遥控 Windows 希沃管家的解锁与锁定；作为 HugoAura-Enhanced 的配套工具，调用其已接管的锁屏控制器。  
-  **特点**：原生 Android 按键机客户端；Windows 桥通过 HugoAura 钩子加载；UDP 自动发现。  
+  **技术栈**：Java、Android SDK  
+  **功能**：SAA 模块在局域网内解锁/锁定希沃管家；KFS 模块远程控制 BAT 任务：启动Kill / 停止Kill / 启动Hugo。  
+  **特点**：零第三方运行库；支持无触摸屏的大屏/按键机；SAA 支持 UDP 发现与 Token；KFS 支持状态轮询去重、动作防重复与旧接口降级。  
   **许可证**：GPL-3.0-or-later
 
-## 白板激活
+## 白板
 
 - [sw_en3_keygen](https://github.com/LIGHTENINGXGAMES/sw_en3_keygen)
 
@@ -178,9 +197,17 @@
 - [TruthEasiNote5](https://github.com/yux112/TruthEasiNote5)
 
   ![Stars](https://img.shields.io/github/stars/yux112/TruthEasiNote5?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/yux112/TruthEasiNote5?style=flat-square)  
-  **技术栈**：C#（.NET Framework）  
+  **技术栈**：C#（.NET Framework)  
   **功能**：使非希沃一体机也能模拟希沃品牌一体机的启动过程。  
   **特点**：修补希沃白板5的配置文件，使用命名管道结束相关进程，启动服务与白板。  
+  **许可证**：MIT
+  
+- [seewo-board-rust](https://github.com/plank-bbbl/seewo-board-rust)
+  
+  ![Stars](https://img.shields.io/github/stars/plank-bbbl/seewo-board-rust?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/plank-bbbl/seewo-board-rust?style=flat-square)  
+  **技术栈**：Rust、WebAssembly、Android  
+  **功能**：用 Rust 从零复刻的跨平台课堂白板，支持备课与授课、形状/表格/思维导图/图表/公式/函数/学科工具、导入 `.enbx` / `.enxb` 课件、笔迹压缩、保存 JSON 与导出 PNG。  
+  **特点**：提供 Windows/Linux/macOS/Android/Web 发行产物。  
   **许可证**：MIT
 
 ## 定制与美化
@@ -215,6 +242,14 @@
   **技术栈**：C、C++、C#（ClassIsland 插件)  
   **功能**：把 ClassIsland 主界面覆盖到希沃管家全屏锁屏之上，支持“优先显示课表”与“隐藏界面”两种策略。  
   **特点**：注入 x86 希沃主进程，MinHook + 窗口子类化拦截窗口显示/置顶/输入钩子；带应急手势结束锁屏进程。  
+  **许可证**：未知
+
+- [MFS — Motion For SeeWo](https://github.com/yingo-server/MFS)
+
+  ![Stars](https://img.shields.io/github/stars/yingo-server/MFS?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/yingo-server/MFS?style=flat-square)  
+  **技术栈**：Python  
+  **功能**：希沃 4K 一体机开机动画，提供 4K / 1080p 两套 `bootanimation.zip` 与多方案 `boot0.bmp`。  
+  **特点**：每帧只绘制 logo 附近区域，相对整幅 4K 帧方案节省 93.7%。  
   **许可证**：未知
 
 ## 监控与反监控
@@ -537,6 +572,14 @@
   **功能**：查看和编辑希沃白板课件元素的元数据；在备课模式选中元素后右键“编辑元素元数据”，保存更改并保存课件。  
   **特点**：项目由 AI 生成，使用前建议复核。  
   **许可证**：MIT
+
+- [EasiPluginPdfReader](https://github.com/xiaofeiTM233/EasiPluginPdfReader)
+
+  ![Stars](https://img.shields.io/github/stars/xiaofeiTM233/EasiPluginPdfReader?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/xiaofeiTM233/EasiPluginPdfReader?style=flat-square)  
+  **技术栈**：C#、WPF、.NET 6、PdfiumViewer、DocumentFormat.OpenXml  
+  **功能**：希沃白板 5 原生插件，接管课件中在线文档卡片的打开，在独立阅读器窗口阅读并批注，并支持希沃工具栏标绘。  
+  **特点**：文档页作为独立视觉层铺在透明画板下方，批注元素独立保留，完整笔工具与宿主命令/状态双向绑定。  
+  **许可证**：未知
 
 - [seewo-fix](https://github.com/FaintGhost/seewo-fix)
 
